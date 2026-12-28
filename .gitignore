@@ -1,0 +1,16 @@
+# build output
+fix/build/
+*.apk
+*.idsig
+*.p12
+*.pass
+*.keystore
+
+# zip artifacts rebuilt locally
+OPD2413-GPU-*.zip
+
+# os / editor noise
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
