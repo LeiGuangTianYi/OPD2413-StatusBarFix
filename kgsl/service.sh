@@ -1,4 +1,6 @@
 #!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# 适配对象：a709560839/StatusBarMonitor（作者 jj, GPLv3）
 # Read-only Adreno telemetry for the OPD2413 monitor. No system or vendor files are modified.
 MODDIR=/data/adb/modules/opd2413_sbm_gpu
 cd "$MODDIR" || exit 1

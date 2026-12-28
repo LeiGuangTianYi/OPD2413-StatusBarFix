@@ -1,3 +1,8 @@
+/*
+ * OPD2413 状态栏监视器修复
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * 适配对象：a709560839/StatusBarMonitor（作者 jj, GPLv3）
+ */
 package local.opd2413.sbmfix;
 public class Test {
     static void check(boolean condition){ if(!condition)throw new AssertionError(); }

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# 适配对象：a709560839/StatusBarMonitor（作者 jj, GPLv3）
 $ErrorActionPreference='Stop'
 Set-Location $PSScriptRoot
 $bt="$env:ANDROID_HOME\build-tools\34.0.0"
